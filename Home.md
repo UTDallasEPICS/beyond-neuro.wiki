@@ -1,4 +1,4 @@
-BeyondNeuro is a free website of calm, untimed brain exercises for stroke survivors, people living with dementia, and the caregivers who sit with them. It was built by UT Dallas EPICS for our community partner, HDGU.
+BeyondNeuro is a free website of calm, untimed brain exercises for stroke survivors, people living with dementia, and the caregivers who sit with them. 
 
 The app has nine therapy modules (Reminiscence, Reality Orientation, Coloring, Puzzles, Music, Digital & VR, Writing, Dual-Task Exercise, and Horticulture). Each module has three activities, and each activity has levels. Anyone can play the first three levels of every activity without an account. Signing in with an email code unlocks the rest.
 
